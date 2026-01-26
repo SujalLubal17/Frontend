@@ -5,6 +5,8 @@ import PostCard from '@/components/PostCard'
 import { generateSEO } from '@/lib/seo'
 import { serverApiGet } from '@/lib/serverApi'
 
+export const runtime = 'edge'
+
 /* ---------------- DATA ---------------- */
 async function getCategory(slug: string) {
   const [categoryRes, postsRes] = await Promise.all([
@@ -35,11 +37,11 @@ export async function generateMetadata(
   const image = category.image?.url
 
   return generateSEO({
-  title: `${category.name} Articles – BlueBlog`,
-  description: `Browse all published articles in the ${category.name} category on BlueBlog.`,
-  url: `/category/${category.slug}`,
-  ...(image ? { image } : {}),
-})
+    title: `${category.name} Articles – BlueBlog`,
+    description: `Browse all published articles in the ${category.name} category on BlueBlog.`,
+    url: `/category/${category.slug}`,
+    ...(image ? { image } : {}),
+  })
 
 }
 

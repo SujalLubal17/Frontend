@@ -15,6 +15,7 @@ import CategoryCardSkeleton from '@/components/skeletons/CategoryCardSkeleton'
 import { serverApiGet } from '@/lib/serverApi'
 
 export const dynamic = 'force-dynamic'
+export const runtime = 'edge'
 
 export const metadata = generateSEO({
   title: 'BlueBlog – Modern Tech Blogging Platform',

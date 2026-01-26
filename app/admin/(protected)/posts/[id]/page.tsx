@@ -9,6 +9,8 @@ import { Category, UserRole, Image as ImageType } from '@prisma/client'
 import { useRouter } from 'next/navigation'
 import { apiGet, apiPut } from '@/lib/api'
 
+export const runtime = 'edge'
+
 const Editor = dynamic(() => import('@/components/Editor'), { ssr: false })
 
 interface PageProps {

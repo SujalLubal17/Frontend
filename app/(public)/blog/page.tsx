@@ -1,5 +1,6 @@
 import { Suspense } from 'react'
 export const dynamic = 'force-dynamic'
+export const runtime = 'edge'
 import { Filter } from 'lucide-react'
 import BlogSearchInput from '@/components/blog/BlogSearchInput'
 import { generateSEO } from '@/lib/seo'

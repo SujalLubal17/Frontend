@@ -10,6 +10,8 @@ import { renderTipTapContent } from '@/lib/renderContent'
 import PostCard from '@/components/PostCard'
 import { serverApiGet } from '@/lib/serverApi'
 
+export const runtime = 'edge'
+
 /* ---------------- DATA ---------------- */
 
 async function getPost(slug: string) {

@@ -1,5 +1,6 @@
 import { Suspense } from 'react'
 export const dynamic = 'force-dynamic'
+export const runtime = 'edge'
 import { generateSEO } from '@/lib/seo'
 import CategoryGrid from '@/components/CategoryGrid'
 import CategoryCardSkeleton from '@/components/skeletons/CategoryCardSkeleton'
